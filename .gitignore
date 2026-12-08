@@ -1,0 +1,35 @@
+# Dependencies and build output
+node_modules/
+dist/
+*.log
+
+# Secrets and local configuration (API keys, credentials)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+.claude/settings.local.json
+
+# Patient data must never be committed: exported records and any imported medical files
+medidx-*.json
+*.medidx.json
+exports/
+patient-files/
+uploads/
+
+# Browser-automation artifacts (screenshots, page snapshots, console logs of the app)
+.playwright-mcp/
+playwright-report/
+test-results/
+coverage/
+
+# Editor and OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
